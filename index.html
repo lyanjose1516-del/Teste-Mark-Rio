@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elvis Tribute Legacy</title>
+    <meta name="description" content="O tributo mais fiel e respeitoso a Elvis Presley reconhecido internacionalmente. BBC de Londres e 7 títulos internacionais." />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://nadiribeirosalaodebeleza.com.br/wp-content/uploads/2026/02/1762958627725-removebg-preview.png">
+
+    <!-- Social Media Sharing (Open Graph / Twitter) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Elvis Tribute Legacy" />
+    <meta property="og:description" content="O tributo mais fiel e respeitoso a Elvis Presley reconhecido internacionalmente. BBC de Londres e 7 títulos internacionais." />
+    <meta property="og:image" content="https://igormiranda.com.br/wp-content/uploads/2022/06/Elvis-Presley-Las-Vegas.jpg" />
+    <meta property="og:image:secure_url" content="https://igormiranda.com.br/wp-content/uploads/2022/06/Elvis-Presley-Las-Vegas.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Elvis Tribute Legacy" />
+    <meta name="twitter:description" content="O tributo mais fiel e respeitoso a Elvis Presley reconhecido internacionalmente." />
+    <meta name="twitter:image" content="https://igormiranda.com.br/wp-content/uploads/2022/06/Elvis-Presley-Las-Vegas.jpg" />
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                gold: '#dec17f',
+                goldLight: '#fbf5b7',
+                goldDark: '#b08d55',
+                navy: '#070c22',
+                navyLight: '#151b3b',
+                white: '#ffffff',
+                teal: '#2c7a7b', 
+              }
+            },
+            fontFamily: {
+              sans: ['Montserrat', 'sans-serif'],
+            },
+            animation: {
+              'marquee': 'marquee 30s linear infinite',
+              'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+              'pulse-glow': 'pulseGlow 3s infinite',
+              'shimmer': 'shimmer 2s linear infinite',
+              'float-slow': 'floatSlow 14s ease-in-out infinite',
+              'float-medium': 'floatMedium 11s ease-in-out infinite',
+              'float-image': 'floatImage 13s ease-in-out infinite',
+              'pulse-text': 'pulseText 2.2s ease-in-out infinite',
+            },
+            keyframes: {
+              marquee: {
+                '0%': { transform: 'translateX(0%)' },
+                '100%': { transform: 'translateX(-50%)' },
+              },
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              pulseGlow: {
+                '0%, 100%': { boxShadow: '0 0 10px rgba(222, 193, 127, 0.2)' },
+                '50%': { boxShadow: '0 0 25px rgba(222, 193, 127, 0.6)' },
+              },
+              shimmer: {
+                '0%': { backgroundPosition: '200% center' },
+                '100%': { backgroundPosition: '-200% center' },
+              },
+              floatSlow: {
+                '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
+                '50%': { transform: 'translateY(-20px) rotate(3deg)' },
+              },
+              floatMedium: {
+                '0%, 100%': { transform: 'translateY(0) translateX(0) rotate(0deg)' },
+                '33%': { transform: 'translateY(-15px) translateX(10px) rotate(-4deg)' },
+                '66%': { transform: 'translateY(10px) translateX(-5px) rotate(2deg)' },
+              },
+              floatImage: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-12px)' },
+              },
+              pulseText: {
+                '0%, 100%': { transform: 'scale(1)', textShadow: '0 0 0 rgba(222, 193, 127, 0)' },
+                '50%': { transform: 'scale(1.04)', textShadow: '0 0 15px rgba(222, 193, 127, 0.5)' },
+              }
+            },
+            backgroundImage: {
+              'gold-gradient': 'linear-gradient(135deg, #b08d55 0%, #dec17f 50%, #fbf5b7 100%)',
+              'gold-text': 'linear-gradient(to right, #dec17f, #fbf5b7, #dec17f)',
+              'stage-light': 'radial-gradient(circle at top center, rgba(222, 193, 127, 0.15) 0%, rgba(7, 12, 34, 0) 70%)',
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 12px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #070c22;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: linear-gradient(to bottom, #b08d55, #dec17f);
+        border-radius: 6px;
+        border: 3px solid #070c22;
+      }
+      /* Firefox Scrollbar */
+      * {
+        scrollbar-width: thin;
+        scrollbar-color: #dec17f #070c22;
+      }
+
+      /* Base styles */
+      body {
+        background-color: #070c22;
+        color: #ffffff;
+        font-family: 'Montserrat', sans-serif;
+        overflow-x: hidden;
+      }
+
+      /* Typography Utilities */
+      .text-gold-gradient {
+        background: linear-gradient(to right, #dec17f, #fbf5b7, #dec17f, #b08d55);
+        background-size: 300% auto;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: shimmer 5s linear infinite;
+      }
+
+      .text-shadow-glow {
+        text-shadow: 0 0 20px rgba(222, 193, 127, 0.3);
+      }
+
+      /* Visual Effects */
+      .box-glow {
+        box-shadow: 0 0 15px rgba(222, 193, 127, 0.1);
+        transition: box-shadow 0.3s ease, transform 0.3s ease;
+      }
+      .box-glow:hover {
+        box-shadow: 0 0 30px rgba(222, 193, 127, 0.3);
+      }
+
+      .stage-spotlight-bg {
+        background: radial-gradient(ellipse at top, rgba(222, 193, 127, 0.15) 0%, rgba(7, 12, 34, 0.8) 60%, rgba(7, 12, 34, 1) 100%);
+      }
+
+      .grain-overlay {
+        position: relative;
+      }
+      .grain-overlay::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      /* Animation Utility Classes */
+      .reveal-on-scroll {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+      }
+      .reveal-on-scroll.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      
+      .reveal-left {
+        opacity: 0;
+        transform: translateX(-30px);
+        transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+      }
+      .reveal-left.is-visible {
+        opacity: 1;
+        transform: translateX(0);
+      }
+
+      .reveal-right {
+        opacity: 0;
+        transform: translateX(30px);
+        transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+      }
+      .reveal-right.is-visible {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.4",
+    "path": "https://esm.sh/path@^0.12.7",
+    "url": "https://esm.sh/url@^0.11.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
